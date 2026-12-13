@@ -4,6 +4,8 @@
 
 本專案包含兩項 Kaggle 競賽的程式碼與執行說明。
 
+[閱讀競賽筆記（PDF，28 頁）](docs/機器學習工程應用與技法_競賽筆記.pdf)
+
 ## Classification
 
 使用 LightGBM 偵測建築物電表讀數異常。
